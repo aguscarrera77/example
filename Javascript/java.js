@@ -1,0 +1,151 @@
+/*let edad= 47;
+let nombre= 'agustin';
+console.log(edad);
+console.log(nombre);
+
+alert('Bienvenido al curso de Diseno Web');
+prompt('como se llama usted');*/
+/*
+let nombre='Lucas';
+ console.log('Hola '+ nombre +'. Como estas? ');
+
+ let usuario=prompt('Como te llamas');
+
+ alert('Hola'+' '+ usuario +' Bienvenido a mi pagina.');
+ 
+ let color1= prompt('Elija un color');
+ let color2=prompt('Elija otro color');
+
+ console.log('Si mezclas '+ color1+' y '+color2+' No respetas la formula 60 30 10');*/
+/* uso dos prompt para sumar sus valores y que se vean en el console.log y el parseInt para asegurarme que ingrese numeros enteros
+ let number1= parseInt(prompt('Ingrese el primer numero'));
+ let number2= parseInt(prompt('Ingrese el segundo numero'));
+
+ alert('La suma de los numeros ingresados: '+(number1*number2));
+
+if ciclo que depende de un condicional y la sintaxis es:
+if(condicional){
+codigo.
+}
+si es true se imprime y si es false no se imprime el ciclo.s
+
+let age=Number(prompt('que edad tenes'));
+
+if(age>=18){
+alert('Acceso Permitido.');  
+}
+else{
+alert('Usted vayase a otra pagina.');
+
+}
+
+/* genero 2 variables con prompt una valido el usario y la otra password*/
+/*
+let user=prompt('Ingrese su usuario');
+let password= prompt('Ingreso su password');
+
+if(user!=="" && password!==''){
+
+console.log('Usted a ingresado a su perfil.')
+
+}
+else{
+    alert('Complete sus datos.');
+}
+
+let saber= prompt('Usted sabe de Javascript?Si/No');
+
+if(saber==='Si'){
+console.log('Usted puede ingresar al curso');
+}
+else if(saber==='No'){
+
+ console.log('Hago un curso de ingreso');
+}
+else{alert('Ingresa la palabra correcta.')};
+
+Comienzo del ciclo for
+let numero= prompt('Que tabla de multiplicar queres ver');
+
+for(let i=0; i<=10;i++){
+
+console.log(numero+'x'+i+'='+(numero*i));
+
+}*/
+document.getElementById('parrafo').innerText='Texto con estilo nuevo';
+document.getElementById('parrafo').style.color='darkgreen';
+document.getElementById('parrafo').style.fontSize='24px';
+document.getElementById('parrafo').style.fontWeight='bold';
+document.getElementById('parrafo').style.backgroundColor='black';
+
+function calcularIva(){
+let precio= document.getElementById('precioInput').value;
+precio=parseFloat(precio);
+
+if(!isNaN(precio)&& precio>0){
+let iva= precio*0.21;
+let total= precio + iva;
+ document.getElementById("resultado").innerText =
+          "IVA: $" + iva.toFixed(2) + "\nPrecio final: $" + total.toFixed(2);
+      } else {
+        document.getElementById("resultado").innerText =
+          "⚠️ Ingresá un número válido.";
+      }
+
+
+
+};
+
+let precioInput=document.getElementById('precioInput');
+precioInput.addEventListener('focus',function(){
+precioInput.style.border='2px solid #00bfff';
+
+});
+let boton=document.getElementById('boton');
+
+const body=document.body;
+
+body.classList.add('tema-claro');
+boton.addEventListener('click',function(){
+if(body.classList.contains('tema-claro')){
+body.classList.remove('tema-claro');
+body.classList.add('tema-oscuro');
+boton.innerText='Modo Claro.'
+
+}else{
+  body.classList.remove('tema-oscuro');
+  body.classList.add('tema-claro');
+  boton.innerText='Modo Oscuro';
+
+}
+
+
+})
+
+const menuBtn=document.getElementById('menu-btn');
+const menu=document.getElementById('menu');
+const menuItem=document.getElementById('menu-item');
+const submenu=document.getElementById('submenu');
+
+menuBtn.addEventListener('click',function(){
+
+menu.classList.toggle('oculto');
+
+
+});
+menuItem.addEventListener('mouseenter',function(){
+submenu.classList.remove('oculto');
+});
+menuItem.addEventListener('mouseleave',function(){
+submenu.classList.add('oculto');
+
+
+})
+document.getElementById("btn").addEventListener("click", () => {
+  Swal.fire({
+    title: "¡Compra confirmada!",
+    text: "Gracias por tu pedido 😃",
+    icon: "success",
+    confirmButtonText: "Aceptar"
+  });
+});

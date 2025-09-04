@@ -1,0 +1,40 @@
+/* Selector universal: reset de márgenes y paddings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Estilo para la tarjeta */
+  .tarjeta {
+    background-color: #f0f4f8; /* color de fondo */
+    width: 300px; /* ancho fijo */
+    padding: 20px; /* espacio interno */
+    margin: 30px auto; /* centrado horizontal */
+    border: 2px solid #007BFF; /* borde azul */
+    border-radius: 10px; /* esquinas redondeadas */
+    font-family: Arial, sans-serif; /* fuente */
+    text-align: center; /* centrado horizontal del texto */
+  }
+  
+  /* Estilo para nombre */
+  .nombre {
+    color: #333; /* color del texto */
+    font-size: 24px; /* tamaño */
+    font-weight: bold; /* negrita */
+    font-style: normal;
+    text-transform: uppercase;
+  }
+  
+  /* Profesión */
+  .profesion {
+    color: #007BFF;
+    font-size: 18px;
+    font-style: italic;
+  }
+  
+  /* Contacto */
+  .contacto {
+    text-decoration: underline;
+  }
+  
